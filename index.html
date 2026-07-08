@@ -1,11 +1,295 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Institute</title>
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    
+    <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Beginner clothes e-commerce website using HTML and CSS by Sonu Career Institute">
+    <meta name="keywords"
+        content="HTML, CSS, Clothes Store, E-Commerce Website, Sonu Career Institute">
+    <meta name="author" content="Sonu Career Institute">
+
+    <title>Style Store | Sonu Career Institute</title>
+
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="container header-content">
+
+            <a href="#home" class="logo" aria-label="Style Store Home">
+                <span class="logo-mark">SCI</span>
+                <span class="logo-text">Style Store</span>
+            </a>
+
+            <nav class="main-nav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#categories">Categories</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#offers">Offers</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <a href="#cart" class="cart-link">Cart (0)</a>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="hero" id="home">
+            <div class="container hero-content">
+
+                <div class="hero-text">
+                    <p class="small-title">Sonu Career Institute Project</p>
+
+                    <h1>Beginner Clothes E-Commerce Website</h1>
+
+                    <p>
+                        Learn how to create a clean online clothing store layout using
+                        semantic HTML tags and simple CSS.
+                    </p>
+
+                    <a href="#products" class="primary-btn">Shop Collection</a>
+                </div>
+
+                <aside class="hero-card">
+                    <h2>Project Features</h2>
+
+                    <ul>
+                        <li>Header and navigation</li>
+                        <li>Hero banner</li>
+                        <li>Category cards</li>
+                        <li>Product cards</li>
+                        <li>Offer and footer section</li>
+                    </ul>
+                </aside>
+
+            </div>
+        </section>
+
+        <section class="categories" id="categories">
+            <div class="container">
+
+                <div class="section-heading">
+                    <h2>Shop by Category</h2>
+                    <p>Categories help users find clothes quickly.</p>
+                </div>
+
+                <div class="category-grid">
+
+                    <article class="category-card">
+                        <h3>Men</h3>
+                        <p>Shirts, jeans, jackets and casual wear.</p>
+                    </article>
+
+                    <article class="category-card">
+                        <h3>Women</h3>
+                        <p>Kurtis, tops, dresses and fashion wear.</p>
+                    </article>
+
+                    <article class="category-card">
+                        <h3>Kids</h3>
+                        <p>Comfortable clothes for children.</p>
+                    </article>
+
+                    <article class="category-card">
+                        <h3>Accessories</h3>
+                        <p>Bags, caps, belts and fashion items.</p>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+        <section class="products" id="products">
+    <div class="container">
+
+        <div class="section-heading">
+            <h2>Featured Clothes</h2>
+            <p>Each product card uses the article tag because it is independent content.</p>
+        </div>
+
+        <div class="product-grid">
+
+            <article class="product-card">
+                <figure class="product-image">
+                    <div class="image-box">Shirt</div>
+                    <figcaption>Formal Cotton Shirt</figcaption>
+                </figure>
+
+                <div class="product-details">
+                    <p class="badge">New Arrival</p>
+                    <h3>Formal Cotton Shirt</h3>
+                    <p>Comfortable cotton shirt for office and college use.</p>
+
+                    <div class="product-row">
+                        <strong>Rs. 899</strong>
+                        <span>4.6 Rating</span>
+                    </div>
+
+                    <button type="button">Add to Cart</button>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <figure class="product-image">
+                    <div class="image-box">Kurti</div>
+                    <figcaption>Printed Kurti</figcaption>
+                </figure>
+
+                <div class="product-details">
+                    <p class="badge">Popular</p>
+                    <h3>Printed Kurti</h3>
+                    <p>Stylish printed kurti for daily and festive wear.</p>
+
+                    <div class="product-row">
+                        <strong>Rs. 1,199</strong>
+                        <span>4.8 Rating</span>
+                    </div>
+
+                    <button type="button">Add to Cart</button>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <figure class="product-image">
+                    <div class="image-box">Jacket</div>
+                    <figcaption>Denim Jacket</figcaption>
+                </figure>
+
+                <div class="product-details">
+                    <p class="badge">Best Seller</p>
+                    <h3>Denim Jacket</h3>
+                    <p>Trendy denim jacket for winter and casual fashion.</p>
+
+                    <div class="product-row">
+                        <strong>Rs. 1,799</strong>
+                        <span>4.7 Rating</span>
+                    </div>
+
+                    <button type="button">Add to Cart</button>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <figure class="product-image">
+                    <div class="image-box">Kids</div>
+                    <figcaption>Kids T-Shirt</figcaption>
+                </figure>
+
+                <div class="product-details">
+                    <p class="badge">Budget Pick</p>
+                    <h3>Kids T-Shirt</h3>
+                    <p>Soft and colorful T-shirt for children.</p>
+
+                    <div class="product-row">
+                        <strong>Rs. 499</strong>
+                        <span>4.5 Rating</span>
+                    </div>
+
+                    <button type="button">Add to Cart</button>
+                </div>
+            </article>
+
+        </div>
+
+    </div>
+</section>
+
+<section class="offer" id="offers">
+    <div class="container offer-box">
+
+        <div>
+            <p class="small-title">Special Offer</p>
+            <h2>Flat 30% Off on Student Fashion Collection</h2>
+            <p>Use this section to show discounts, coupons and seasonal offers.</p>
+        </div>
+
+        <a href="#products" class="secondary-btn">View Products</a>
+
+    </div>
+</section>
+
+<section class="cart-preview" id="cart">
+    <div class="container">
+
+        <div class="section-heading">
+            <h2>Cart Preview Structure</h2>
+            <p>This is only a design preview. JavaScript can be added later.</p>
+        </div>
+
+        <div class="cart-box">
+            <p>Selected Item: Formal Cotton Shirt</p>
+            <p>Quantity: 1</p>
+            <p>Total: Rs. 899</p>
+
+            <button type="button">Checkout</button>
+        </div>
+
+    </div>
+</section>
+
+</main>
+
+<footer class="site-footer" id="contact">
+    <div class="container footer-grid">
+
+        <div>
+            <h2>Sonu Career Institute</h2>
+            <p>
+                This beginner project helps students understand how HTML tags are used
+                in real website development.
+            </p>
+        </div>
+
+        <div>
+            <h3>Quick Links</h3>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#offers">Offers</a></li>
+            </ul>
+        </div>
+
+        <div>
+            <h3>Contact</h3>
+
+            <address>
+                Sonu Career Institute<br>
+                Nagpur, Maharashtra<br>
+                Email: support@sonucareerinstitute.com
+            </address>
+        </div>
+
+    </div>
+
+    <p class="copyright">
+        Copyright 2026 Sonu Career Institute. All Rights Reserved.
+    </p>
+</footer>
+
 </body>
+</html>
+</body>
+
 </html>
